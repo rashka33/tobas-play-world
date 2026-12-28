@@ -8,7 +8,8 @@ window.TW = window.TW || {};
     wizard: 'Magic time!', space: 'Blast off!', vanity: 'So pretty!', lab: "Let's mix!", dragon: 'A dragon friend!',
     animals: 'Hello, animal friends!', sorting: "Let's sort!", helper: "Let's help Mummy!",
     whosays: 'Hello, animals!', bubbles: 'Bubbles!',
-    glow: 'Glow drawing! Draw with light!'
+    glow: 'Glow drawing! Draw with light!',
+    drive: 'ABC Drive!', videos: 'Watch a video!'
   };
   TW.current = function () { return current; };
 
